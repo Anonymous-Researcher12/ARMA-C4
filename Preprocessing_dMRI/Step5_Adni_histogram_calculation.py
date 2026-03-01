@@ -7,7 +7,7 @@ Original file is located at
     https://colab.research.google.com/drive/1znbgdN6pPQWk2odGauydnniJkXhlGJ2b
 """
 
-from google.colab import drive
+# removed for anonymous review
 # removed for anonymous review('/content/drive')
 
 import os
@@ -17,7 +17,7 @@ import nibabel as nib
 # ----------------------------------
 # Paths
 # ----------------------------------
-base_dir = "/content/drive/MyDrive/TejaswiAbburi_va797/Dataset/ISBI_ADNI_CN_dataset"
+base_dir = "/dataset/path/Dataset/ISBI_ADNI_CN_dataset"
 
 subjects_dirs = {
     "46": os.path.join(base_dir, "DTI_parameters/DTI_parameters_46_diff_CN_updated"),
@@ -138,7 +138,7 @@ import nibabel as nib
 # ----------------------------------
 # Paths
 # ----------------------------------
-base_dir = "/content/drive/MyDrive/TejaswiAbburi_va797/Dataset/ISBI_ADNI_CN_dataset"
+base_dir = "/dataset/path/Dataset/ISBI_ADNI_CN_dataset"
 
 subjects_dirs = {
     "46": os.path.join(base_dir, "DTI_parameters/DTI_parameters_46_diff_CN_updated"),
@@ -259,7 +259,7 @@ import nibabel as nib
 # ----------------------------------
 # Paths
 # ----------------------------------
-base_dir = "/content/drive/MyDrive/TejaswiAbburi_va797/Dataset/ISBI_ADNI_CN_dataset"
+base_dir = "/dataset/path/Dataset/ISBI_ADNI_CN_dataset"
 
 subjects_dirs = {
     "46": os.path.join(base_dir, "DTI_parameters/DTI_parameters_46_diff_CN_updated"),
@@ -375,7 +375,7 @@ import os
 import numpy as np
 import nibabel as nib
 
-base_dir = "/content/drive/MyDrive/TejaswiAbburi_va797/Dataset/ISBI_ADNI_CN_dataset"
+base_dir = "/dataset/path/Dataset/ISBI_ADNI_CN_dataset"
 
 subjects_dirs = {
     "46": os.path.join(base_dir, "DTI_parameters/DTI_parameters_46_diff_CN_updated"),
@@ -492,7 +492,7 @@ import nibabel as nib
 # ----------------------------------
 # Paths
 # ----------------------------------
-base_dir = "/content/drive/MyDrive/TejaswiAbburi_va797/Dataset/ISBI_ADNI_MCI_dataset"
+base_dir = "/dataset/path/Dataset/ISBI_ADNI_MCI_dataset"
 
 subjects_dirs = {
     "46": os.path.join(base_dir, "step4_MCI_DTI_parameters/DTI_parameters_46_diff_MCI_updated"),
@@ -744,7 +744,7 @@ import nibabel as nib
 # ----------------------------------
 # Paths
 # ----------------------------------
-base_dir = "/content/drive/MyDrive/TejaswiAbburi_va797/Dataset/ISBI_ADNI_MCI_dataset"
+base_dir = "/dataset/path/Dataset/ISBI_ADNI_MCI_dataset"
 
 subjects_dirs = {
     "46": os.path.join(base_dir, "step4_MCI_DTI_parameters/DTI_parameters_46_diff_MCI_updated"),
@@ -996,7 +996,7 @@ import nibabel as nib
 # ----------------------------------
 # Paths
 # ----------------------------------
-base_dir = "/content/drive/MyDrive/TejaswiAbburi_va797/Dataset/ISBI_ADNI_MCI_dataset"
+base_dir = "/dataset/path/Dataset/ISBI_ADNI_MCI_dataset"
 
 subjects_dirs = {
     "46": os.path.join(base_dir, "step4_MCI_DTI_parameters/DTI_parameters_46_diff_MCI_updated"),
@@ -1249,7 +1249,7 @@ import nibabel as nib
 # ----------------------------------
 # Paths
 # ----------------------------------
-base_dir = "/content/drive/MyDrive/TejaswiAbburi_va797/Dataset/ISBI_ADNI_MCI_dataset"
+base_dir = "/dataset/path/Dataset/ISBI_ADNI_MCI_dataset"
 
 subjects_dirs = {
     "46": os.path.join(base_dir, "step4_MCI_DTI_parameters/DTI_parameters_46_diff_MCI_updated"),
@@ -1502,7 +1502,7 @@ import nibabel as nib
 # ----------------------------------
 # Paths
 # ----------------------------------
-base_dir = "/content/drive/MyDrive/TejaswiAbburi_va797/Dataset/ISBI_ADNI_MCI_dataset"
+base_dir = "/dataset/path/Dataset/ISBI_ADNI_MCI_dataset"
 
 subjects_dirs = {
     "46": os.path.join(base_dir, "step4_MCI_DTI_parameters/DTI_parameters_46_diff_MCI_updated"),
@@ -1755,7 +1755,7 @@ import nibabel as nib
 # ----------------------------------
 # Paths
 # ----------------------------------
-base_dir = "/content/drive/MyDrive/TejaswiAbburi_va797/Dataset/ISBI_ADNI_AD_dataset"
+base_dir = "/dataset/path/Dataset/ISBI_ADNI_AD_dataset"
 
 subjects_dirs = {
     "46": os.path.join(base_dir, "step4_AD_DTI_parameters/DTI_parameters_46_diff_AD"),

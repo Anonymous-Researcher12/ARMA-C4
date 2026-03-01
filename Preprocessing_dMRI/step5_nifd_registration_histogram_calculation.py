@@ -7,12 +7,12 @@ Original file is located at
     https://colab.research.google.com/drive/1u8eSLD8DH3Xeor-0q2ZoVYsJ5FiXJRjD
 """
 
-from google.colab import drive
+# removed for anonymous review
 # removed for anonymous review('/content/drive')
 
 import nibabel as nib
 
-dwi_file = "/content/drive/MyDrive/TejaswiAbburi_va797/Dataset/NIFD_complete_dataset/NIFD_Controls/NIFD_processed_controls/1_S_0107_M_66_Controls/4d_img_DTI_4d_img_1_S_0107_Controls.nii.gz"
+dwi_file = "/dataset/path/Dataset/NIFD_complete_dataset/NIFD_Controls/NIFD_processed_controls/1_S_0107_M_66_Controls/4d_img_DTI_4d_img_1_S_0107_Controls.nii.gz"
 
 img = nib.load(dwi_file)
 data = img.get_fdata()
@@ -22,7 +22,7 @@ print("Shape:", data.shape)
 import os
 import nibabel as nib
 
-base_dir = "/content/drive/MyDrive/TejaswiAbburi_va797/Dataset/NIFD_complete_dataset/NIFD_Controls/NIFD_processed_controls"
+base_dir = "/dataset/path/Dataset/NIFD_complete_dataset/NIFD_Controls/NIFD_processed_controls"
 
 subjects = sorted(os.listdir(base_dir))
 
@@ -57,7 +57,7 @@ for subj in subjects:
 import os
 import nibabel as nib
 
-base_dir = "/content/drive/MyDrive/TejaswiAbburi_va797/Dataset/NIFD_complete_dataset/NIFD_Patients/NIFD_complete_Patients_final"
+base_dir = "/dataset/path/Dataset/NIFD_complete_dataset/NIFD_Patients/NIFD_complete_Patients_final"
 
 subjects = sorted(os.listdir(base_dir))
 
@@ -96,10 +96,10 @@ for subj in subjects:
 import os
 import ants
 
-nifd_base = "/content/drive/MyDrive/TejaswiAbburi_va797/Dataset/NIFD_complete_dataset/NIFD_Controls/NIFD_Controls_DTI_parameters"
-moving_image_path = "/content/drive/MyDrive/TejaswiAbburi_va797/Dataset/FMRIB58_FA_1mm.nii.gz"
-label_image_path = "/content/drive/MyDrive/TejaswiAbburi_va797/Dataset/JHU-ICBM-labels-1mm.nii.gz"
-output_folder = "/content/drive/MyDrive/TejaswiAbburi_va797/Dataset/NIFD_complete_dataset/registered_JHU_labels"
+nifd_base = "/dataset/path/Dataset/NIFD_complete_dataset/NIFD_Controls/NIFD_Controls_DTI_parameters"
+moving_image_path = "/dataset/path/Dataset/FMRIB58_FA_1mm.nii.gz"
+label_image_path = "/dataset/path/Dataset/JHU-ICBM-labels-1mm.nii.gz"
+output_folder = "/dataset/path/Dataset/NIFD_complete_dataset/registered_JHU_labels"
 
 os.makedirs(output_folder, exist_ok=True)
 
@@ -154,10 +154,10 @@ import os
 import ants
 
 # Paths
-nifd_base = "/content/drive/MyDrive/TejaswiAbburi_va797/Dataset/NIFD_complete_dataset/NIFD_Patients/NIFD_Patients_DTI_parameters"
-moving_image_path = "/content/drive/MyDrive/TejaswiAbburi_va797/Dataset/FMRIB58_FA_1mm.nii.gz"
-label_image_path = "/content/drive/MyDrive/TejaswiAbburi_va797/Dataset/JHU-ICBM-labels-1mm.nii.gz"
-output_folder = "/content/drive/MyDrive/TejaswiAbburi_va797/Dataset/NIFD_complete_dataset/registered_JHU_labels_Patients"
+nifd_base = "/dataset/path/Dataset/NIFD_complete_dataset/NIFD_Patients/NIFD_Patients_DTI_parameters"
+moving_image_path = "/dataset/path/Dataset/FMRIB58_FA_1mm.nii.gz"
+label_image_path = "/dataset/path/Dataset/JHU-ICBM-labels-1mm.nii.gz"
+output_folder = "/dataset/path/Dataset/NIFD_complete_dataset/registered_JHU_labels_Patients"
 
 os.makedirs(output_folder, exist_ok=True)
 
@@ -215,9 +215,9 @@ import os
 import numpy as np
 import nibabel as nib
 
-subjects_dir = "/content/drive/MyDrive/TejaswiAbburi_va797/Dataset/NIFD_complete_dataset/NIFD_Controls/NIFD_Controls_DTI_parameters"
-atlas_dir    = "/content/drive/MyDrive/TejaswiAbburi_va797/Dataset/NIFD_complete_dataset/registered_JHU_labels"
-output_file  = "/content/drive/MyDrive/TejaswiAbburi_va797/Dataset/NIFD_Histogram_Features/FA"
+subjects_dir = "/dataset/path/Dataset/NIFD_complete_dataset/NIFD_Controls/NIFD_Controls_DTI_parameters"
+atlas_dir    = "/dataset/path/Dataset/NIFD_complete_dataset/registered_JHU_labels"
+output_file  = "/dataset/path/Dataset/NIFD_Histogram_Features/FA"
 
 roi_labels = [5, 7, 8, 16, 18, 36, 37, 38, 39]
 
@@ -284,9 +284,9 @@ import os
 import numpy as np
 import nibabel as nib
 
-subjects_dir = "/content/drive/MyDrive/TejaswiAbburi_va797/Dataset/NIFD_complete_dataset/NIFD_Patients/NIFD_Patients_DTI_parameters"
-atlas_dir    = "/content/drive/MyDrive/TejaswiAbburi_va797/Dataset/NIFD_complete_dataset/registered_JHU_labels_Patients"
-output_file  = "/content/drive/MyDrive/TejaswiAbburi_va797/Dataset/NIFD_Histogram_Features/FA"
+subjects_dir = "/dataset/path/Dataset/NIFD_complete_dataset/NIFD_Patients/NIFD_Patients_DTI_parameters"
+atlas_dir    = "/dataset/path/Dataset/NIFD_complete_dataset/registered_JHU_labels_Patients"
+output_file  = "/dataset/path/Dataset/NIFD_Histogram_Features/FA"
 
 roi_labels = [5, 7, 8, 16, 18, 36, 37, 38, 39]
 
